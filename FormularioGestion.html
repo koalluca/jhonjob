@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connect 360 - Acceso al Sistema</title>
+
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --rojo: #d91023;
+      --azul: #0d6efd;
+    }
+
+    body {
+      background: linear-gradient(135deg, #065baf 0%, #ce2d2d 100%);
+      min-height: 100vh;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    .card-connect {
+      max-width: 500px;
+      margin: 5% auto;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.12);
+      border: none;
+    }
+
+    .header-connect {
+      background: linear-gradient(135deg, #c01020);
+      color: white;
+      padding: 2.8rem 2rem;
+      text-align: center;
+    }
+
+    .header-connect h1 {
+      font-weight: 900;
+      font-size: 2.4rem;
+      margin: 0;
+      letter-spacing: -1px;
+    }
+
+    .header-connect p {
+      margin-top: 8px;
+      font-weight: 500;
+      opacity: 0.95;
+    }
+
+    .form-body {
+      padding: 3rem;
+      background: white;
+    }
+
+    .form-floating > .form-control {
+      height: 62px;
+      padding: 1rem 1.2rem;
+      font-size: 1.1rem;
+      border-radius: 14px;
+    }
+
+    .form-floating > label {
+      padding: 1rem 1.2rem;
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    .form-floating > .form-control:focus ~ label,
+    .form-floating > .form-control:not(:placeholder-shown) ~ label {
+      color: white;
+      font-weight: 600;
+    }
+
+    .form-floating > .form-control:focus {
+      border-color: red;
+      box-shadow: 0 0 0 0.25rem rgba(217, 16, 35, 0.2);
+    }
+
+    .btn-connect {
+      background: rgb(177, 6, 34);
+      border: none;
+      font-weight: 700;
+      padding: 1rem;
+      border-radius: 14px;
+      font-size: 1.15rem;
+      letter-spacing: 0.5px;
+    }
+
+    .btn-connect:hover {
+      background: #b91d2d;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(217, 16, 35, 0.35);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="card card-connect">
+
+      <!-- Cabecera Connect 360 -->
+      <div class="header-connect">
+        <h1>Connect 360</h1>
+        <p class="mb-0">Plataforma Integral de Gestión Empresarial</p>
+      </div>
+
+      <div class="form-body">
+        <form>
+          <!-- Email -->
+          <div class="form-floating mb-4">
+            <input type="email" class="form-control" id="email360" placeholder="tunombre@connect360.pe" required>
+            <label for="email360">
+              Dirección de Email
+            </label>
+          </div>
+
+          <!-- Contraseña -->
+          <div class="form-floating mb-5">
+            <input type="password" class="form-control" id="pass360" placeholder="Contraseña" required>
+            <label for="pass360">
+              Contraseña
+            </label>
+          </div>
+
+          <!-- Botón -->
+          <div class="d-grid">
+            <button type="submit" class="btn btn-connect text-white btn-lg">
+              Ingresar a Connect 360
+            </button>
+          </div>
+
+          <div class="text-center mt-4">
+            <small class="text-muted">
+              ¿No tienes cuenta? <a href="#" style="color: var(--rojo-peru); font-weight: 600;">Regístrate aquí</a>
+            </small>
+          </div>
+
+          <hr class="my-4">
+
+          <div class="text-center">
+            <small class="text-muted">
+              © 2025 Connect 360 Perú S.A.C. • RUC 20765432109 • Lima, Perú
+            </small>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
